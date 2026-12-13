@@ -2,7 +2,7 @@
 
 这是 `menglimi/astrbot_plugin_private_companion` 的 MaiBot 原生核心移植版。它不是直接运行 AstrBot 代码，而是用 MaiBot SDK 重建持续陪伴主链。
 
-> 原 AstrBot 插件版权归原作者所有，本项目保留移植说明与 GPL-3.0-or-later 许可。
+> 原 AstrBot 插件版权归原作者所有；本项目为上游 AGPL-3.0 作品的派生移植，按 AGPL-3.0 协议开源，详见 [LICENSE](LICENSE)。
 
 已实现：目标私聊白名单、双层回复上下文注入、连续状态、近期互动、LLM 用户摘要、长期备注、专属称呼、免打扰、每日配额和主动关怀。
 
